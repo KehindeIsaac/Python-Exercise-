@@ -1,0 +1,282 @@
+# 1. -- This function prints "Hello, World!"
+def hello_world():
+    print("Hello, World!")
+
+hello_world()
+
+
+# 2. -- This function prints a greeting using a name
+name = "Kehinde"
+def greet(name):
+    print("Hello", name)
+
+greet(name)
+
+
+# 3. -- This function returns the square of a number
+number = 5
+def square(num):
+    return num * num
+
+print("Square:", square(number))
+
+
+# 4. -- This function adds two numbers
+a = 50
+b = 20
+def add(a, b):
+    return a + b
+
+print("Sum:", add(a, b))
+
+
+# 5. -- This function returns the maximum of two numbers
+def maximum(a, b):
+    if a > b:
+        return a
+    else:
+        return b
+
+print("Maximum:", maximum(a, b))
+
+
+# 6. -- This function checks if a number is even or odd
+num = 7
+def even_or_odd(num):
+    if num % 2 == 0:
+        return "Even"
+    else:
+        return "Odd"
+
+print("Number is:", even_or_odd(num))
+
+
+# 7. -- This function returns the length of a string
+text = "Python"
+def string_length(text):
+    return len(text)
+
+print("Length:", string_length(text))
+
+
+# 8. -- This function converts Celsius to Fahrenheit
+celsius = 30
+def celsius_to_fahrenheit(c):
+    return (c * 9/5) + 32
+
+print("Fahrenheit:", celsius_to_fahrenheit(celsius))
+
+
+# 9. -- This function returns the average of numbers in a list
+numbers = [10, 20, 30, 40]
+def average(nums):
+    return sum(nums) / len(nums)
+
+print("Average:", average(numbers))
+
+
+# 10. -- This function counts vowels in a string
+word = "Programming"
+def count_vowels(text):
+    vowels = "aeiouAEIOU"
+    count = 0
+    for letter in text:
+        if letter in vowels:
+            count += 1
+    return count
+
+print("Vowels:", count_vowels(word))
+
+
+# 11. -- This function removes duplicate values from a list
+values = [1, 2, 2, 3, 4, 4]
+def unique_list(lst):
+    return list(set(lst))
+
+print("Unique values:", unique_list(values))
+
+
+# 12. -- This function checks if a word is a palindrome
+pal = "madam"
+def is_palindrome(word):
+    return word == word[::-1]
+
+print("Is palindrome:", is_palindrome(pal))
+
+
+# 13. -- This function calculates simple interest
+p = 1000
+r = 5
+t = 2
+def simple_interest(p, r, t):
+    return (p * r * t) / 100
+
+print("Simple Interest:", simple_interest(p, r, t))
+
+
+# 14. -- This function calculates tax using a default rate
+amount = 5000
+def calculate_tax(amount, tax_rate=0.1):
+    return amount * tax_rate
+
+print("Tax:", calculate_tax(amount))
+
+
+# 15. -- This function finds the factorial of a number
+num = 5
+def factorial(n):
+    if n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+print("Factorial:", factorial(num))
+
+
+# 16. -- This function adds any number of values
+def sum_all(*args):
+    return sum(args)
+
+print("Total:", sum_all(5, 10, 15))
+
+
+# 17. -- This function returns the minimum number in a list
+nums = [3, 6, 1, 8]
+def minimum(nums):
+    return min(nums)
+
+print("Minimum:", minimum(nums))
+
+
+# 18. -- This function converts minutes to hours and minutes
+minutes = 130
+def convert_minutes(m):
+    hours = m // 60
+    mins = m % 60
+    return hours, mins
+
+print("Hours and minutes:", convert_minutes(minutes))
+
+
+# 19. -- This function prints a welcome message
+username = "Kehinde"
+def welcome(username):
+    print("Welcome", username)
+
+welcome(username)
+
+
+# 20. -- This function calculates the area of a rectangle
+length = 10
+width = 5
+def rectangle_area(l, w):
+    return l * w
+
+print("Area:", rectangle_area(length, width))
+
+
+# 21. -- This function returns the largest number in a list
+nums = [10, 50, 30]
+def largest(nums):
+    return max(nums)
+
+print("Largest:", largest(nums))
+
+
+# 22. -- This function checks if a number is positive, negative, or zero
+number = -5
+def number_type(n):
+    if n > 0:
+        return "Positive"
+    elif n < 0:
+        return "Negative"
+    else:
+        return "Zero"
+
+print("Number type:", number_type(number))
+
+
+# 23. -- This function reverses a string
+text = "Python"
+def reverse_string(text):
+    return text[::-1]
+
+print("Reversed:", reverse_string(text))
+
+
+# 24. -- This function finds the power of a number
+base = 2
+exp = 3
+def power(b, e):
+    return b ** e
+
+print("Power:", power(base, exp))
+
+
+# 25. -- This function returns a grade based on score
+score = 75
+def grade(score):
+    if score >= 70:
+        return "A"
+    elif score >= 60:
+        return "B"
+    elif score >= 50:
+        return "C"
+    elif score >= 45:
+        return "D"
+    else:
+        return "F"
+
+print("Grade:", grade(score))
+
+
+# 26. -- This function counts words in a sentence
+sentence = "Python is very easy"
+def count_words(sentence):
+    return len(sentence.split())
+
+print("Word count:", count_words(sentence))
+
+
+# 27. -- This function checks if a number is prime
+num = 17
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, n):
+        if n % i == 0:
+            return False
+    return True
+
+print("Is prime:", is_prime(num))
+
+
+# 28. -- This function returns the sum of digits of a number
+number = 1234
+def sum_of_digits(n):
+    total = 0
+    for digit in str(n):
+        total += int(digit)
+    return total
+
+print("Sum of digits:", sum_of_digits(number))
+
+
+# 29. -- This function applies a discount to prices
+prices = [1000, 2000, 3000]
+def apply_discount(prices, discount=0.1):
+    new_prices = []
+    for price in prices:
+        new_prices.append(price - (price * discount))
+    return new_prices
+
+print("Discounted prices:", apply_discount(prices))
+
+
+# 30. -- This function formats a full name
+first = "kehinde"
+last = "isaac"
+def full_name(first, last):
+    return first.capitalize() + " " + last.capitalize()
+
+print("Full Name:", full_name(first, last))
